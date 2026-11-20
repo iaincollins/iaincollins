@@ -19,7 +19,7 @@ Some of the projects I've worked on recently. Many are video game and/or data ce
 ## 🧊 [Tiny isometric engine and city simulator](https://microstate.neocities.org)
 
 <p align="center">
- <a href="https://explore.iaincollins.com"><img src="https://github.com/user-attachments/assets/7d97e6b8-00b7-46b8-beec-df8d66ec00f9" width="800"></a>
+ <a href="https://microstate.neocities.org"><img src="https://github.com/user-attachments/assets/7d97e6b8-00b7-46b8-beec-df8d66ec00f9" width="800"></a>
 </p>
 
 A standalone web-based isometric tile engine smaller with entirely procedurally generated graphics. Terrain, sprites and cities are all generated at runtime from deterministic rules, keeping the total application size around 150 KB.
