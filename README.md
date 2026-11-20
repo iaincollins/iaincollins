@@ -1,12 +1,10 @@
 # 🧔 Personal profile
 
-I live in [Edinburgh, Scotland](https://www.google.com/maps/place/Edinburgh/@55.9412083,-3.2053387,12z/data=!3m1!4b1!4m6!3m5!1s0x4887b800a5982623:0x64f2147b7ce71727!8m2!3d55.953252!4d-3.188267!16zL20vMDJtNzc?entry=ttu&g_ep=EgoyMDI1MTExMi4wIKXMDSoASAFQAw%3D%3D) and work as an [Associate Technical Director](https://www.linkedin.com/in/iaincollins) at the game studio [Scopely](https://scopely.com).
-
-Before joining Scopely, I was an Engineering Manager at [Unity](https://unity.com/) on Game Backend running services including authentication, player and game state storage, and socio-competitive services and SDKs, used by thousands of games across all mobile, console and desktop platforms. Before that The Economist, BBC News, Sky and other network service providers since the mid 90's.
-
 For over 25 years I've been creating, maintaining, and contributing to open-source software on a wide range of platforms (web, desktop, mobile, server and device software), ranging from hacks to small libraries, popular frameworks, desktop and server applications, and civic tech projects. Most of my personal projects on GitHub are small side projects I work on for fun, and in some cases to inform my work.
 
-<i>Some of the free open source software I've created has been used in products and services from organisations including IBM, ChatGPT, Unity as well as by organisations including Amnesty International, Friends of the Earth, the ISU (International Space University) and in tens of thousands of open source projects. The majority of my work on open source is non-commercial in nature but some of my work in the past was supported by funding from government departments and NGOs and others from larger grants from organisations like Google; all sponsored work should have acknowledgement in the relevant repository and/or attached to the relevant organisation.</i>
+<i>Some of the free open source software I've created has been used in products and services from organisations including IBM, ChatGPT, Unity as well as by organisations including Amnesty International, Friends of the Earth, the ISU (International Space University) and in tens of thousands of open source projects.</i>
+
+<i>The majority of my work on open source projects are non-commercial in nature but some of my work has been supported by funding from government departments and NGOs and others from larger grants from organisations like Google; all sponsored work should have acknowledgement in the relevant repository and/or attached to the relevant organization.</i>
 
 ### Links
 
@@ -16,24 +14,23 @@ For over 25 years I've been creating, maintaining, and contributing to open-sour
 
 # ✍️ Side projects
 
-Some of the projects I've worked on recently - many are video game and/or data centric.
+Some of the projects I've worked on recently. Many are video game and/or data centric, which overlaps with my work.
 
-## 🧊 [Web based isometric terrain engine and city simulator](https://microstate.neocities.org)
+## 🧊 [Tiny isometric engine and city simulator](https://microstate.neocities.org)
 
-<p>
- <a href="https://microstate.neocities.org"><img src="https://github.com/user-attachments/assets/cce4b28e-c696-488b-bf14-b133dc194585" height="240"></a>
-  <a href="https://microstate.neocities.org"><img src="https://github.com/user-attachments/assets/9668d056-841d-4cb5-a27c-965724af133b" height="240"></a>
+<p align="center">
+ <a href="https://explore.iaincollins.com"><img src="https://github.com/user-attachments/assets/7d97e6b8-00b7-46b8-beec-df8d66ec00f9" width="800"></a>
 </p>
 
-A standalone web-based isometric tile engine from scratch.
+A standalone web-based isometric tile engine smaller with entirely procedurally generated graphics. Terrain, sprites and cities are all generated at runtime from deterministic rules, keeping the total application size around 150 KB.
 
-As well as simple flat and fixed-elevation terrain and dungeon maps built using pre-rendered tiles (either bitmaps and vector art), it supports complex maps with dynamic terrain and entirely procedurally generated worlds (terrain, buildings, roads, trees) - and allows tiles of arbitrary heights and transformations, with configurable degrees of quadrilateral shading.
+The engine tries to deliver optimal performance across mobile, tablet, and desktop devices using a hardware-accelerated 2D Canvas and a combination of direct drawing and batch rendering. The use of procedurally generated art results in a compact payload, although pre-rendered bitmap and vector art is also supported.
 
-The engine tries to deliver optimal performance across mobile, tablet, and desktop devices using a hardware-accelerated 2D Canvas and a combination of direct drawing and batch rendering. The use of procedurally generated art results in a compact payload of ~100 KB in the form of a single self-contained HTML file with inline JS and CSS.
+As well as simple flat and fixed-elevation terrain - as seen in simple simulators and dungeon style games - it can support complex maps with dynamic terrain and entirely procedurally generated worlds (terrain, buildings, roads, trees) - and allows tiles of arbitrary heights and transformations, with configurable degrees of quadrilateral shading.
 
-Dynamic generation allows for a high degree of variation in world objects and enables runtime blending of tile vertices and visual effects like corner rounding. This makes possible a range of rendering effects, including smooth transitions in height and/or color between adjacent tiles. It also supports dynamic zooming and tilting of the camera (dynamic dimetric projection) and can support rendering native resolution on any display - depending on the device hardware.
+Dynamic generation of terrain and sprites allows for a high degree of variation in world objects and enables runtime blending of tile vertices and visual effects like corner rounding. This makes possible a range of rendering effects, including smooth transitions in height and/or color between adjacent tiles. It also supports dynamic zooming and tilting of the camera (dynamic dimetric projection) and can support rendering native resolution on any display - depending on the device hardware.
 
-MicroState is implemented entirely in vanilla ECMAScript (JavaScript) with no build-time or runtime dependencies or transpilation, the engine uses a purely 2D Canvas to create the illusion of a 2.5D environment. While still an early stage tech demo and a work in progress, it is interactive and "playable" - you can building out a city and attempting to maximise the rating / inhabiant satisfaction.
+MicroState is implemented entirely in vanilla ECMAScript (JavaScript) with no build-time or runtime dependencies or transpilation, the engine uses a purely 2D Canvas to create the illusion of a 3D environment. While still a work in progress, it is interactive and "playable" - you build and develop a city with a simple economy simulation.
 
 ## 🎮 [Procedurally generated scenes using WebGL](https://explore.iaincollins.com)
 
@@ -53,7 +50,7 @@ Note: This project was created few years ago; modern LLMs are now able to genera
  <a href="https://ardent-insight.com"><img src="https://github.com/user-attachments/assets/971a4ced-5b4a-4fbd-86be-11f739422081" width="800"></a>
 </p>
 
-Ardent Insight is a live-updating database encompassing over 150 million star systems and millions of commodity buy/sell orders in a galactic trade database. It handles a stream of real time game data driving millions of updates per day. The data originates from players of the game Elite Dangerous, collected from game clients and submitted to the Elite Dangerous Data Network (EDDN), using a process approved by the game's developer (Frontier Developments). Both the frontend and backend are built in JavaScript, with SQLite as the database, with a socket interface and a RESTful API. Players can also sign in securely with their in-game account using OAuth.
+Ardent Insight is a live-updating database encompassing 200 million star systems and millions of commodity buy/sell orders in a galactic trade database. It handles a stream of real time game data driving millions of updates per day. The data originates from players of the game Elite Dangerous, collected from game clients and submitted to the Elite Dangerous Data Network (EDDN), using a process approved by the game's developer (Frontier Developments). Both the frontend and backend are built in JavaScript, with SQLite as the database, with a socket interface and a RESTful API. Players can also sign in securely with their in-game account using OAuth.
 
 Beyond being a functional tool for players and developers, who are able to use the API in their own third-party add ons for the game, the project is an example of how you can build scalable and reliable backend infrastructure, with support for large scale multiplayer games - with a single node supporting traffic from thousands of connected players - using simple open-source software running at very low cost.
 
